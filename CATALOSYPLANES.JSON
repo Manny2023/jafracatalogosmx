@@ -1,6 +1,17 @@
 {
   "filas": [
     {
+      "titulo": "DICIEMBRE",
+      "color": "#2E7D32",
+      "items": [
+        {
+          "titulo": "ADELANTO",
+          "img": "https://lh3.googleusercontent.com/d/1QtBP96LfhLBDrlldawMQtu2-46hWRUCw=w1000",
+          "link": "https://drive.google.com/file/d/1QtBP96LfhLBDrlldawMQtu2-46hWRUCw/view?usp=drive_link"
+        }
+      ]
+    },
+    {
       "titulo": "NOVIEMBRE",
       "color": "#2E7D32",
       "items": [
