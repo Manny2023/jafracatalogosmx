@@ -5,9 +5,24 @@
       "color": "#2E7D32",
       "items": [
         {
-          "titulo": "ADELANTO",
-          "img": "https://lh3.googleusercontent.com/d/1QtBP96LfhLBDrlldawMQtu2-46hWRUCw=w1000",
-          "link": "https://drive.google.com/file/d/1QtBP96LfhLBDrlldawMQtu2-46hWRUCw/view?usp=drive_link"
+          "titulo": "diciembre",
+          "img": "https://lh3.googleusercontent.com/d/1UtRgYENA45D4nTdVRhwXcNbApfnbe7gT=w1000",
+          "link": "https://drive.google.com/file/d/1UtRgYENA45D4nTdVRhwXcNbApfnbe7gT/view?usp=drive_link"
+        },
+        {
+          "titulo": "ofertas",
+          "img": "https://lh3.googleusercontent.com/d/18obSVLRfqTWTU5i0VbInHyBT7ZrD2U82=w1000",
+          "link": "https://drive.google.com/file/d/18obSVLRfqTWTU5i0VbInHyBT7ZrD2U82/view?usp=drive_link"
+        },
+        {
+          "titulo": "lista de precios",
+          "img": "https://lh3.googleusercontent.com/d/1WFj2TGwOzYzWJ77k9mAbtSVdYz89NAME=w1000",
+          "link": "https://drive.google.com/file/d/1WFj2TGwOzYzWJ77k9mAbtSVdYz89NAME/view?usp=drive_link"
+        },
+        {
+          "titulo": "pla promo",
+          "img": "https://lh3.googleusercontent.com/d/1aTVAOKLenRFpq-mk3F3vh7dmL580e9ya=w1000",
+          "link": "https://drive.google.com/file/d/1aTVAOKLenRFpq-mk3F3vh7dmL580e9ya/view?usp=drive_link"
         }
       ]
     },
